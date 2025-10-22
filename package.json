@@ -1,0 +1,32 @@
+{
+  "name": "codegrid-nite-riot-landing-page-reveal-javascript",
+  "version": "1.0.0",
+  "description": "Landing page reveal animation built with GSAP, SplitType, and Vite.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vite",
+    "gsap",
+    "split-type",
+    "landing-page",
+    "animation",
+    "frontend",
+    "codegrid"
+  ],
+  "author": "Worapon Jintajirakul",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^7.1.10"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "split-type": "^0.3.4"
+  }
+}
